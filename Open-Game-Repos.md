@@ -18,3 +18,9 @@
 ### <a href = "https://github.com/FrictionalGames/AmnesiaAMachineForPigs">Amnesia: A Machine For Pigs</a>
 <p>C++
 <p>Currently the engine uses fbx sdk 2012 which isn't avalable anymore which means the engine wont compile. If you want to give a shot anyway you can find the sdk here: <a href = "https://www.autodesk.com/fbx">FBX</a>
+
+### <a href = "https://github.com/Atlantis-PBEM/Atlantis">Atlantis PBEM</a>
+<p>C++
+
+### <a href = "https://github.com/bobeff/open-source-games">Open Source Games</a>
+<p>A list of different open-source video games and commercial video games open-source remakes.
