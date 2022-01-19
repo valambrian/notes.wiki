@@ -23,4 +23,4 @@
 <p>C++
 
 ### <a href = "https://github.com/bobeff/open-source-games">Open Source Games</a>
-<p>A list of different open-source video games and commercial video games open-source remakes.
+<p>A list of various open-source video games and commercial video games open-source remakes.
