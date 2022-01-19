@@ -4,3 +4,12 @@
 
 ### <a href = "https://github.com/ekolis/FrEee">FrEee</a>
 <p>FrEee is an open-source 4X game designed to be an enhanced remake of Malfador Machinations' Space Empires IV.
+
+### <a href = "https://github.com/BlindMindStudios/StarRuler2-Source">Star Ruler 2</a>
+<p>Star Ruler 2 is a massive scale 4X/RTS set in space.
+
+### <a href = "https://github.com/FrictionalGames/AmnesiaTheDarkDescent">Amnesia: The Dark Descent</a>
+<p>Currently the engine uses fbx sdk 2012 which isn't avalable anymore which means the engine wont compile. If you want to give a shot anyway you can find the sdk here: <a href = "https://www.autodesk.com/fbx">FBX</a>
+
+### <a href = "https://github.com/FrictionalGames/AmnesiaAMachineForPigs">Amnesia: A Machine For Pigs</a>
+<p>Currently the engine uses fbx sdk 2012 which isn't avalable anymore which means the engine wont compile. If you want to give a shot anyway you can find the sdk here: <a href = "https://www.autodesk.com/fbx">FBX</a>
