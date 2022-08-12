@@ -24,3 +24,6 @@
 
 ### <a href = "https://github.com/bobeff/open-source-games">Open Source Games</a>
 <p>A list of various open-source video games and commercial video games open-source remakes.
+
+### <a href = "https://osgameclones.com/">Open Source Clones</a>
+<p>"This site tries to gather open-source or source-available remakes of great old games in one place."
